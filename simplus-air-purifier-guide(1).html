@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Simplus KQJH004 • Air Purifier Guide</title>
+  <meta name="description" content="Comprehensive guide for Simplus KQJH004 air purifier - Cascade Hideaway exclusive" />
+  <meta name="theme-color" content="#0ea5a9" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-start: #f0f4f8;
+      --bg-end: #d9e2ec;
+      --ink: #0f172a;
+      --ink-light: #334155;
+      --muted: #64748b;
+      --brand1: #0ea5a9;
+      --brand2: #2563eb;
+      --brand3: #8b5cf6;
+      --accent: #10b981;
+      --warn: #ef4444;
+      --glass: rgba(255,255,255,.88);
+      --glass-strong: rgba(255,255,255,.95);
+      --glass-border: rgba(15,23,42,.12);
+      --shadow-sm: 0 2px 8px rgba(2,6,23,.06);
+      --shadow: 0 8px 24px rgba(2,6,23,.12);
+      --shadow-lg: 0 20px 48px rgba(2,6,23,.18);
+      --cascade-brand: #0ea5a9;
+    }
+    
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-start: #0b1220;
+        --bg-end: #1e293b;
+        --ink: #f1f5f9;
+        --ink-light: #cbd5e1;
+        --muted: #94a3b8;
+        --glass: rgba(15,23,42,.85);
+        --glass-strong: rgba(15,23,42,.95);
+        --glass-border: rgba(255,255,255,.12);
+        --shadow-sm: 0 4px 12px rgba(0,0,0,.4);
+        --shadow: 0 12px 32px rgba(0,0,0,.5);
+        --shadow-lg: 0 24px 56px rgba(0,0,0,.6);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    html, body {
+      height: 100%;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    
+    body {
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+      background-attachment: fixed;
+      line-height: 1.6;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .bg-animation {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      opacity: 0.4;
+      pointer-events: none;
+    }
+    
+    .bg-circle {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      animation: float 20s infinite ease-in-out;
+    }
+    
+    .bg-circle:nth-child(1) {
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, var(--brand1), transparent);
+      top: -100px;
+      left: -100px;
+      animation-delay: 0s;
+    }
+    
+    .bg-circle:nth-child(2) {
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, var(--brand2), transparent);
+      bottom: -150px;
+      right: -150px;
+      animation-delay: 7s;
+    }
+    
+    .bg-circle:nth-child(3) {
+      width: 350px;
+      height: 350px;
+      background: radial-gradient(circle, var(--brand3), transparent);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      animation-delay: 14s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(30px, -30px) scale(1.1); }
+      66% { transform: translate(-30px, 30px) scale(0.9); }
+    }
+
+    .cascade-watermark {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      opacity: 0.5;
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      padding: 8px 14px;
+      border-radius: 20px;
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-sm);
+      z-index: 100;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      transition: opacity 0.3s ease;
+    }
+    
+    .cascade-watermark:hover {
+      opacity: 0.8;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: clamp(20px, 4vw, 60px) clamp(16px, 4vw, 40px);
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+      animation: fadeInDown 0.8s ease;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--glass-strong);
+      backdrop-filter: blur(16px);
+      padding: 16px 32px;
+      border-radius: 50px;
+      border: 1.5px solid var(--glass-border);
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      animation: glow 3s ease-in-out infinite;
+    }
+
+    @keyframes glow {
+      0%, 100% { box-shadow: var(--shadow), 0 0 20px rgba(14,165,169,0.2); }
+      50% { box-shadow: var(--shadow-lg), 0 0 40px rgba(14,165,169,0.4); }
+    }
+
+    .logo-icon {
+      font-size: 2.5rem;
+      line-height: 1;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, var(--brand1), var(--brand2), var(--brand3));
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+      animation: gradientShift 4s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      font-weight: 600;
+      margin-bottom: 28px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 24px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      background: var(--glass-strong);
+      color: var(--brand2);
+      border: 1.5px solid var(--glass-border);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: var(--shadow-lg);
+      background: var(--glass);
+    }
+
+    .btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .progress-container {
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      border-radius: 24px;
+      border: 1.5px solid var(--glass-border);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      margin-bottom: 32px;
+      animation: fadeIn 0.8s ease 0.2s backwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .progress-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      font-size: 0.95rem;
+    }
+
+    .progress-bar-bg {
+      height: 12px;
+      background: var(--glass-border);
+      border-radius: 50px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: linear-gradient(90deg, var(--brand1), var(--brand2));
+      border-radius: 50px;
+      transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .progress-bar::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      animation: shimmer 2s infinite;
+    }
+
+    @keyframes shimmer {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      border-radius: 24px;
+      border: 1.5px solid var(--glass-border);
+      box-shadow: var(--shadow);
+      padding: 32px;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      animation: fadeIn 0.8s ease backwards;
+    }
+
+    .card:nth-child(1) { animation-delay: 0.1s; }
+    .card:nth-child(2) { animation-delay: 0.2s; }
+    .card:nth-child(3) { animation-delay: 0.3s; }
+    .card:nth-child(4) { animation-delay: 0.4s; }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--brand1);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .card-icon {
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    h2 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .card-description {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .checklist {
+      list-style: none;
+    }
+
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--glass-border);
+      transition: background 0.2s ease;
+    }
+
+    .checklist li:last-child {
+      border-bottom: none;
+    }
+
+    .checklist li:hover {
+      background: rgba(14,165,169,0.05);
+      margin: 0 -16px;
+      padding: 14px 16px;
+      border-radius: 12px;
+    }
+
+    .checklist input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      cursor: pointer;
+      accent-color: var(--brand1);
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .checklist label {
+      cursor: pointer;
+      flex: 1;
+      font-size: 1rem;
+      color: var(--ink-light);
+      font-weight: 500;
+      line-height: 1.5;
+      transition: color 0.2s ease;
+    }
+
+    .checklist input:checked + label {
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 24px;
+      background: rgba(14,165,169,0.03);
+      border-radius: 16px;
+      border: 1px solid var(--glass-border);
+      transition: all 0.3s ease;
+    }
+
+    .step:hover {
+      background: rgba(14,165,169,0.08);
+      transform: translateX(4px);
+      border-color: var(--brand1);
+    }
+
+    .step-number {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--brand1), var(--brand2));
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(14,165,169,0.3);
+    }
+
+    .step h3 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .step p {
+      color: var(--ink-light);
+      line-height: 1.6;
+      font-size: 1rem;
+    }
+
+    .alert {
+      background: linear-gradient(135deg, rgba(239,68,68,0.08), rgba(239,68,68,0.04));
+      border: 1.5px solid rgba(239,68,68,0.3);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 24px;
+    }
+
+    .alert strong {
+      display: block;
+      color: var(--warn);
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+      font-weight: 800;
+    }
+
+    .alert ul {
+      margin-left: 20px;
+      color: var(--ink-light);
+    }
+
+    .alert li {
+      margin: 8px 0;
+      line-height: 1.6;
+    }
+
+    .tip {
+      background: linear-gradient(135deg, rgba(16,185,129,0.08), rgba(16,185,129,0.04));
+      border: 1.5px solid rgba(16,185,129,0.3);
+      border-radius: 16px;
+      padding: 20px;
+      margin-top: 24px;
+    }
+
+    .tip strong {
+      display: block;
+      color: var(--accent);
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      font-weight: 800;
+    }
+
+    .tip p {
+      color: var(--ink-light);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .spec-item {
+      background: rgba(14,165,169,0.05);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      border: 1px solid var(--glass-border);
+      transition: all 0.2s ease;
+    }
+
+    .spec-item:hover {
+      background: rgba(14,165,169,0.1);
+      transform: translateY(-2px);
+    }
+
+    .spec-icon {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    .spec-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    .spec-value {
+      font-size: 1.1rem;
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    details {
+      background: rgba(14,165,169,0.03);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      border: 1px solid var(--glass-border);
+      transition: all 0.2s ease;
+    }
+
+    details:hover {
+      background: rgba(14,165,169,0.06);
+    }
+
+    details[open] {
+      background: rgba(14,165,169,0.08);
+      border-color: var(--brand1);
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: color 0.2s ease;
+    }
+
+    summary:hover {
+      color: var(--brand1);
+    }
+
+    details[open] summary {
+      margin-bottom: 16px;
+      color: var(--brand1);
+    }
+
+    details ul {
+      margin-left: 20px;
+      color: var(--ink-light);
+    }
+
+    details li {
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding: 32px 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 20px 16px;
+      }
+
+      .card {
+        padding: 24px;
+      }
+
+      .step {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .info-row {
+        grid-template-columns: 1fr;
+      }
+
+      .specs-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-animation">
+    <div class="bg-circle"></div>
+    <div class="bg-circle"></div>
+    <div class="bg-circle"></div>
+  </div>
+
+  <div class="cascade-watermark">Cascade Hideaway</div>
+
+  <div class="container">
+    <header>
+      <div class="logo-badge">
+        <span class="logo-icon">🌬️</span>
+        <span style="font-weight: 800; font-size: 1.2rem; letter-spacing: -0.02em;">Simplus</span>
+      </div>
+      <h1>Air Purifier KQJH004</h1>
+      <p class="subtitle">Complete User Guide & Filter Maintenance</p>
+      <div class="actions">
+        <a href="https://pc.simplus.online/pages/air-purifier-kqjh004-user-manual" target="_blank" class="btn">📖 Full Manual</a>
+        <button class="btn" id="copyLinkBtn">🔗 Copy Link</button>
+      </div>
+    </header>
+
+    <div class="progress-container">
+      <div class="progress-label">
+        <span>📋 Setup Checklist</span>
+        <span id="progressText">0%</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar" id="progressBar" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <main>
+      <section class="card">
+        <div class="card-header">
+          <span class="card-icon">✅</span>
+          <h2>Before First Use</h2>
+        </div>
+        <div class="card-description">Complete these steps to prepare your air purifier</div>
+
+        <ul class="checklist" id="needList">
+          <li>
+            <input type="checkbox" id="check1" />
+            <label for="check1">Unpack unit and verify all components included</label>
+          </li>
+          <li>
+            <input type="checkbox" id="check2" />
+            <label for="check2">Remove filter from plastic protective bag</label>
+          </li>
+          <li>
+            <input type="checkbox" id="check3" />
+            <label for="check3">Install filter into unit properly</label>
+          </li>
+          <li>
+            <input type="checkbox" id="check4" />
+            <label for="check4">Choose flat, dry location away from direct sunlight</label>
+          </li>
+          <li>
+            <input type="checkbox" id="check5" />
+            <label for="check5">Verify voltage matches local power supply</label>
+          </li>
+          <li>
+            <input type="checkbox" id="check6" />
+            <label for="check6">Ensure adequate clearance around air inlet/outlet</label>
+          </li>
+          <li>
+            <input type="checkbox" id="check7" />
+            <label for="check7">Plug into proper electrical outlet</label>
+          </li>
+          <li>
+            <input type="checkbox" id="check8" />
+            <label for="check8">Test power on and verify indicator lights</label>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card card-steps">
+        <div class="card-header">
+          <span class="card-icon">🔄</span>
+          <h2>Filter Installation Steps</h2>
+        </div>
+        <div class="card-description">Follow these steps to install or replace the filter</div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div>
+              <h3>🔌 Unplug Unit</h3>
+              <p>Ensure the product is completely unplugged before removing or installing the filter. Safety first!</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-number">2</div>
+            <div>
+              <h3>🔄 Open Base</h3>
+              <p>Invert the product and rotate the base counterclockwise along the direction marked "OPEN".</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-number">3</div>
+            <div>
+              <h3>📦 Remove Filter</h3>
+              <p>Take out the filter from the product. For new filters, carefully remove from plastic protective bag.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-number">4</div>
+            <div>
+              <h3>✅ Install Filter</h3>
+              <p>Place the filter back into the product. Align properly and ensure it sits correctly in position.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-number">5</div>
+            <div>
+              <h3>🔒 Close Base</h3>
+              <p>Install the base and rotate clockwise along the direction marked "CLOSE". Tighten securely.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert">
+          <strong>⚠️ Critical Safety Requirements</strong>
+          <ul>
+            <li>Always unplug before filter maintenance</li>
+            <li>Use only filters specially designed for this model</li>
+            <li>Never use filter for fuel or similar purposes</li>
+            <li>Do not wash filter with water or vacuum clean it</li>
+            <li>Ensure both filter and base properly installed before power on</li>
+          </ul>
+        </div>
+
+        <div class="tip">
+          <strong>💡 Filter Maintenance Tip</strong>
+          <p>Wipe dust from filter surface regularly. Sterilize under sunlight periodically to maintain optimal performance. Replace filter when LED light flashes red continuously.</p>
+        </div>
+      </section>
+
+      <div class="info-row">
+        <section class="card">
+          <div class="card-header">
+            <span class="card-icon">🎛️</span>
+            <h2>Operation Guide</h2>
+          </div>
+          <div class="card-description">Basic controls and functions</div>
+
+          <ul style="list-style: none; padding: 0;">
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--glass-border);">
+              <strong>Power On:</strong> Buzzer rings, all lights flash, enters standby after 1 second
+            </li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--glass-border);">
+              <strong>Auto Mode:</strong> Press power button once from standby - defaults to automatic operation
+            </li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--glass-border);">
+              <strong>Air Quality:</strong> Leaf indicator displays colors based on current air quality
+            </li>
+            <li style="padding: 12px 0;">
+              <strong>Standby:</strong> Press power button again to return to standby mode
+            </li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <span class="card-icon">📊</span>
+            <h2>Specifications</h2>
+          </div>
+          <div class="card-description">Technical details at a glance</div>
+
+          <div class="specs-grid">
+            <div class="spec-item">
+              <div class="spec-icon">⚡</div>
+              <div class="spec-label">Input</div>
+              <div class="spec-value">100-240V</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-icon">🔌</div>
+              <div class="spec-label">Output</div>
+              <div class="spec-value">24VDC</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-icon">💪</div>
+              <div class="spec-label">Power</div>
+              <div class="spec-value">23W</div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-icon">🏷️</div>
+              <div class="spec-label">Model</div>
+              <div class="spec-value">KQJH004</div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="card">
+        <div class="card-header">
+          <span class="card-icon">🧹</span>
+          <h2>Cleaning & Maintenance</h2>
+        </div>
+        <div class="card-description">Keep your air purifier running efficiently</div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div>
+              <h3>🔌 Power Off & Unplug</h3>
+              <p>Always ensure unit is powered off and unplugged before any maintenance.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-number">2</div>
+            <div>
+              <h3>🧽 Clean Exterior</h3>
+              <p>Use soft cloth with neutral cleanser to clean air inlet/outlet and surface. Never use water, wax polish, or chemical solutions.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-number">3</div>
+            <div>
+              <h3>🌟 Maintain Filter</h3>
+              <p>Take out filter and wipe dust from surface. Sterilize under sunlight regularly. Do not wash with water or vacuum clean.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step-number">4</div>
+            <div>
+              <h3>📦 Storage</h3>
+              <p>After completely dry, put on dust cover and store in ventilated area away from sunlight. Turn on for a few minutes periodically during storage.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tip">
+          <strong>💡 Cleaning Schedule</strong>
+          <p>Clean air purifier at least once every 3 months and before extended storage. Clean pre-filter every 2-4 weeks for optimal efficiency.</p>
+        </div>
+      </section>
+
+      <section class="card card-trouble">
+        <div class="card-header">
+          <span class="card-icon">🔧</span>
+          <h2>Troubleshooting</h2>
+        </div>
+        <div class="card-description">Common issues and solutions</div>
+
+        <details>
+          <summary>🔴 Unit won't power on or respond</summary>
+          <ul>
+            <li>Verify power outlet is working with another device</li>
+            <li>Check that voltage matches local power supply</li>
+            <li>Ensure filter and base are properly installed</li>
+            <li>Inspect power cord for any damage</li>
+            <li>Contact customer service if issue persists</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>💨 Weak airflow or poor performance</summary>
+          <ul>
+            <li>Check if filter needs cleaning or replacement</li>
+            <li>Ensure air inlet/outlet are not blocked</li>
+            <li>Clean dust from filter surface regularly</li>
+            <li>Verify unit has adequate clearance space</li>
+            <li>Check for obstructions inside air pathways</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>🚨 Red LED light flashing</summary>
+          <ul>
+            <li>This indicates filter needs replacement</li>
+            <li>Follow filter replacement steps in this guide</li>
+            <li>Use only filters specially designed for KQJH004</li>
+            <li>Ensure filter is installed correctly after replacement</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>🔊 Unusual noise during operation</summary>
+          <ul>
+            <li>Check if unit is placed on stable, level surface</li>
+            <li>Ensure nothing is obstructing the fan or air pathways</li>
+            <li>Verify filter is properly seated and secured</li>
+            <li>Clean any dust buildup from internal components</li>
+            <li>Contact service center if noise persists</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>⚠️ Unit stops working during use</summary>
+          <ul>
+            <li>Check for power supply interruption</li>
+            <li>Verify ambient temperature is within operating range</li>
+            <li>Allow unit to cool down if overheated</li>
+            <li>Ensure air vents are not blocked</li>
+            <li>Unplug for 5 minutes, then restart</li>
+          </ul>
+        </details>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <span class="card-icon">⚠️</span>
+          <h2>Safety Precautions</h2>
+        </div>
+        <div class="card-description">Important safety information</div>
+
+        <div class="alert">
+          <strong>⚠️ Electrical Safety</strong>
+          <ul>
+            <li>Never allow water, liquid, or flammable detergent to contact unit</li>
+            <li>Do not place under air conditioner to prevent condensation</li>
+            <li>Always unplug before moving, cleaning, or maintenance</li>
+            <li>Do not operate with damaged cord or plug</li>
+            <li>Keep away from heat sources and direct sunlight</li>
+          </ul>
+        </div>
+
+        <div class="alert" style="margin-top: 16px;">
+          <strong>⚠️ Operational Safety</strong>
+          <ul>
+            <li>Do not insert fingers or objects into air inlet/outlet</li>
+            <li>Do not use near flammable materials or chemicals</li>
+            <li>Keep children and pets away from unit during operation</li>
+            <li>Do not place on soft surfaces that could block vents</li>
+            <li>Never spray pesticides or perfumes around unit</li>
+            <li>Do not use for any purpose other than air purification</li>
+          </ul>
+        </div>
+
+        <div class="tip">
+          <strong>💡 Best Practices</strong>
+          <p>For optimal performance and longevity: maintain regular cleaning schedule, use in well-ventilated areas, avoid extreme temperatures, replace filters as indicated, and follow all maintenance guidelines in this manual.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2024 Simplus • Model KQJH004 Air Purifier Guide • For complete details, refer to the official manual</p>
+      <p style="margin-top: 8px; font-size: 0.85rem;">⏰ Last updated: <span id="lastUpdated"></span></p>
+      <p style="margin-top: 12px; font-size: 0.85rem;">Customer Service: service@simplus.online</p>
+    </footer>
+  </div>
+
+  <script>
+    const manualURL = "https://pc.simplus.online/pages/air-purifier-kqjh004-user-manual";
+    
+    document.getElementById("lastUpdated").textContent = new Date().toLocaleDateString(undefined, {
+      year: "numeric",
+      month: "long",
+      day: "numeric"
+    });
+
+    document.getElementById("copyLinkBtn")?.addEventListener("click", async (e) => {
+      try {
+        await navigator.clipboard.writeText(manualURL);
+        e.currentTarget.innerHTML = "✅ Copied!";
+        setTimeout(() => {
+          e.currentTarget.innerHTML = "🔗 Copy Link";
+        }, 2000);
+      } catch {
+        e.currentTarget.innerHTML = "📋 Press Ctrl+C";
+      }
+    });
+
+    function updateProgress() {
+      const checks = document.querySelectorAll('#needList input[type="checkbox"]');
+      const done = Array.from(checks).filter(c => c.checked).length;
+      const percent = Math.round((done / checks.length) * 100);
+      
+      document.getElementById("progressBar").style.width = percent + "%";
+      document.getElementById("progressText").textContent = percent + "%";
+      
+      if (percent === 100) {
+        document.getElementById("progressText").textContent = "🎉 Ready!";
+      }
+    }
+
+    document.getElementById("needList")?.addEventListener("change", updateProgress);
+    updateProgress();
+
+    const checkboxes = document.querySelectorAll('#needList input[type="checkbox"]');
+    checkboxes.forEach((cb, i) => {
+      const saved = localStorage.getItem(`simplus-check-${i}`);
+      if (saved === "true") cb.checked = true;
+      
+      cb.addEventListener("change", () => {
+        localStorage.setItem(`simplus-check-${i}`, cb.checked);
+        updateProgress();
+      });
+    });
+  </script>
+</body>
+</html>
